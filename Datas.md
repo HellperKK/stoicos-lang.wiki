@@ -50,3 +50,17 @@ functions. They are usefull when you want your values indexed by somthing else t
 
 A struct is like a Map, with string as keys. They are convenient for getting itheir values with the
 following syntax `my_struct.key`
+
+### Blocks
+
+A block is a collection of statements whose execution is suspended. They are usefull for code whose
+execution can be done multiple times, or event 0 times. A block can be writen like this
+```
+{
+  (println "Hello world!")
+  (println 42)
+  42
+}
+```
+with an list of expressions separated by new lines and enclosed in curly brackets. When a block is
+evaluated, the value of the last expression is returned.
