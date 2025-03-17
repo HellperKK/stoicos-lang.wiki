@@ -1,0 +1,185 @@
+# Api
+
+## Prelude
+
+### (import :Module)
+
+Imports a module, like `(import :Math)`, and stores it in a variable of the same name.
+
+Here's the list a avaliable modules:
+
+- Struct
+- Map
+- Type
+- Loop
+- Math
+
+### (if condition {block} {elseblock})
+
+Executes the block if the condition is true, otherwise executes the else block. Returns the value of the executed block.
+
+
+### (cond [ [condition {block} ] [ condition2 {block2} ] ...])
+
+Iterates throught an array of pairs [condition {block}] utill the condition is true. Returns the value of the corresponding block after execution.
+
+
+### (switch value [ [test {block} ] [ test2 {block2} ] ...])
+
+Tests a value against an array of pairs [test {block}], and executes the corresponding block if the test is true. Returns the value of the corresponding block after execution.
+
+
+### fun [:arg1 :arg2 ...] {block}
+
+Generates an anonymous function.
+
+
+### emun [:name1 :name2 ...]
+
+Generates a string enum.
+
+
+### (println value)
+
+
+Converts a value into a string then prints it to the console with a new line.
+
+
+### (print value)
+
+Converts a value into a string then prints it to the console without a new line.
+
+
+### (debug value)
+
+Prints a value for debugging.
+
+
+### (type :name type)
+
+Sets the type of a variable `name`.
+
+
+### (def :name value)
+
+Sets the value of a variable `name`.
+
+
+### (deffun :name [:arg1 :arg2 ...] {block})
+
+Generates a names function.
+
+
+### (bind [:name1 :name2] [value1 value2])
+
+Sets an arrays of variables to an arrays of values.
+
+
+### (+ arg1 arg2)
+
+Adds two numbers together.
+
+
+### (- arg1 arg2)
+
+Substracts two numbers together.
+
+
+### (* arg1 arg2)
+
+Multiplies two numbers together.
+
+
+### (/ arg1 arg2)
+
+Divides two numbers together.
+
+
+### (// arg1 arg2)
+
+Divides two numbers together and returns the integer part of the result.
+
+
+### (** arg1 arg2)
+
+Raises arg1 to the power of arg2.
+
+
+### (% arg1 arg2)
+
+Divides two numbers together and returns the remainder of the division.
+
+
+### (== arg1 arg2)
+
+Checks if two values are equal.
+
+
+### (!= arg1 arg2)
+
+Checks if two values are not equal.
+
+
+### (< arg1 arg2)
+
+Checks if arg1 is less than arg2.
+
+
+### (<= arg1 arg2)
+
+Checks if arg1 is less than or equal to arg2.
+
+
+### (> arg1 arg2) 
+
+Checks if arg1 is greater than arg2.
+
+
+### (>= arg1 arg2)
+
+Checks if arg1 is greater than or equal to arg2.
+
+
+### (compare arg1 arg2)
+
+Compares two values. Returns -1 if arg1 is less than arg2, 0 if they are equal and 1 if arg1 is greater than arg2.
+
+
+### (&& arg1 arg2)
+
+Checks if both arg1 and arg2 are true. Returns true if both are true, false otherwise.
+
+
+### (|| arg1 arg2)
+
+Checks if either arg1 or arg2 is true. Returns true if either is true, false otherwise.
+
+
+### (! arg1)
+
+Checks if arg1 is false. Returns true if arg1 is false, false otherwise.
+
+
+### (parseInt arg1)
+
+Converts a string to an integer.
+
+
+### (parseFloat arg1)
+
+Converts a string to a float.
+
+
+### (eval arg1)
+
+Evaluates a block.
+
+
+### (|> value [fun1 fun2 ...])
+
+Pipes a value through a series of functions. Returns the value of the last function.
+
+
+### (to_string value)
+
+Converts a value to string.
