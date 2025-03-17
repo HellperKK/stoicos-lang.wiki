@@ -18,11 +18,11 @@ Here's the list a avaliable modules:
 
 Executes the block if the condition is true, otherwise executes the else block. Returns the value of the executed block.
 
-Example 
+Example
 ```
 (if (== 1 2)
   {(println "Hello world!")}
-  {(println "Goodbye world!")} ; prints "Goodbye world!" since 1 != 2. Retruns unit.
+  {(println "Goodbye world!")} ; prints "Goodbye world!" since 1 != 2 and returns unit.
 )
 ```
 
