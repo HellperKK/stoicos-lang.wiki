@@ -18,26 +18,61 @@ Here's the list a avaliable modules:
 
 Executes the block if the condition is true, otherwise executes the else block. Returns the value of the executed block.
 
+Example 
+```
+(if (== 1 2)
+  {(println "Hello world!")}
+  {(println "Goodbye world!")} ; prints "Goodbye world!" since 1 != 2. Retruns unit.
+)
+```
+
 
 ### (cond [ [condition {block} ] [ condition2 {block2} ] ...])
 
 Iterates throught an array of pairs [condition {block}] utill the condition is true. Returns the value of the corresponding block after execution.
 
+Example
+```
+(cond [
+  [(== 1 2) {(println "Hello world!")}]
+  [(== 1 1) {(println "Goodbye world!")}] ;prints "Goodbye world!" and returns unit.
+  [true {(println "Not reached")}]
+])
+```
 
 ### (switch value [ [test {block} ] [ test2 {block2} ] ...])
 
 Tests a value against an array of pairs [test {block}], and executes the corresponding block if the test is true. Returns the value of the corresponding block after execution.
 
+Example
+```
+(switch 42 [
+  [37 {(println "Hello world!")}]
+  [42 {(println "Goodbye world!")}] ;prints "Goodbye world!" and returns unit.
+  [0 {(println "Not reached")}]
+])
+```
 
-### fun [:arg1 :arg2 ...] {block}
+(### fun [:arg1 :arg2 ...] {block})
 
 Generates an anonymous function.
 
+Example
+```
+(fun [:a :b] {
+  (println a)
+  (println b)
+})
+```
 
-### emun [:name1 :name2 ...]
+(### enum [:name1 :name2 ...])
 
 Generates a string enum.
 
+Example
+```
+(enum [:RED :GREEN :BLUE])
+```
 
 ### (println value)
 
@@ -64,16 +99,35 @@ Sets the type of a variable `name`.
 
 Sets the value of a variable `name`.
 
+Example
+```
+(def :my_var 42)
+```
+
 
 ### (deffun :name [:arg1 :arg2 ...] {block})
 
-Generates a names function.
+Generates a named function.
+
+Example
+```
+(deffun :greeting [:name] {
+  (println "Hello ")
+  (println name)
+  (println "!")
+})
+```
 
 
 ### (bind [:name1 :name2] [value1 value2])
 
 Sets an arrays of variables to an arrays of values.
 
+Example 
+```
+(bind [:a :b] [1 2])
+(println b); prints 2
+```
 
 ### (+ arg1 arg2)
 
@@ -178,6 +232,19 @@ Evaluates a block.
 ### (|> value [fun1 fun2 ...])
 
 Pipes a value through a series of functions. Returns the value of the last function.
+
+Example
+```
+(|> "10"
+  [
+    parseInt; parse into 10
+    (#Array.make_range 0) ; makes [0 1 2 3 4 5 6 7 8 9]
+    (#Array.map (fun [:x] {(* x x)})) ; square every values in the array
+    (#Array.reduce + 0) ; sum the array
+    println ; print the result
+  ]
+)
+```
 
 
 ### (to_string value)
