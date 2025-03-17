@@ -14,8 +14,8 @@ function ans the rest are the arguments.
 
 ## Defining a function
 
-A function is defined using the `deffun` function. It takes thress paramers : a symbol representing
-the name of the function, a list of symbols representing the arguments of the function and a block
+A function is defined using the `deffun` function. It takes three parameters : a symbol representing
+the name of the function, an array of symbols representing the arguments of the function and a block
 that is the function body.
 
 For example, you cound write a greeting function like this:
