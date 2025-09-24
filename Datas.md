@@ -3,6 +3,10 @@
 The main principle in the stoicos programming language is to create and tranform data. This is done
 by using functions, which we'll cover in the next section. There are many types of data :
 
+## Immutability
+
+In most programming languages, somme datas are made mutable, witch mean they can change over time. This is nice for performances but can lead to unexpected behaviour we done unproperly. In the stoicos programming language, you can't mutate data. Instead each function will create and return a new data.
+
 ## Simple data
 
 Thoses datas are the base brickis of any program.
