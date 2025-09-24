@@ -234,3 +234,5 @@ Example
 ## (to_string value)
 
 Converts a value to string.
+
+[Next section: Modules](https://github.com/HellperKK/stoicos-lang/wiki/Modules)
