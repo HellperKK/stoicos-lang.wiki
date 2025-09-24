@@ -20,3 +20,4 @@ Once you are done you can read the following sections :
 1. [Variables](https://github.com/HellperKK/stoicos-lang/wiki/Variables)
 2. [Datas](https://github.com/HellperKK/stoicos-lang/wiki/Datas)
 3. [Prelude](https://github.com/HellperKK/stoicos-lang/wiki/Prelude)
+3. [Modules](https://github.com/HellperKK/stoicos-lang/wiki/Modules)

@@ -4,13 +4,11 @@ Functions are an essential part of the stoicos programming language. They allow 
 transform data. A stoicos program is mostly made of function calls, passing some data as input and
 getting a new data as output.
 
-
 ## Calling a function
 
-A function is call like this `(my_function arg1 arg2 ...)`. It is
+A function is call like this `(my_function arg1 arg2 ...)` . It is
 a list of elements enclosed in parenthesis and separated by spaces. The first element is the
 function ans the rest are the arguments.
-
 
 ## Defining a function
 
@@ -27,12 +25,11 @@ For example, you cound write a greeting function like this:
   (println "!")
 })
 ```
-which takes a name as input and greetis it. Then you can call it like that `(greeting "world")`.
 
+which takes a name as input and greetis it. Then you can call it like that `(greeting "world")` .
 
 ## Functions as data
 
 Functions can be passed as data to other functions, and can be returned from other functions.
-
 
 [Next section: Variables](https://github.com/HellperKK/stoicos-lang/wiki/Variables)
