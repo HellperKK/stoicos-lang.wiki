@@ -25,9 +25,9 @@ to escape the `\` character itself, like `\\` .
 ### Symbols
 
 Thay are like string but are prefixed with a `:` character, like `:hello` . Due to their nature, they
-cannont hold spaces and they only have alphanumerical characters and underscores, like `:hello_world`
+cannot hold spaces and they only have alphanumerical characters and underscores, like `:hello_world`
 
-of `:Hello_world_42` .
+or `:Hello_world_42` .
 
 ## Compound data
 
