@@ -17,10 +17,7 @@ They can be any numerical value, either positive or negative.
 
 ### Strings
 
-They are text that is written between double quotes, like `"Hello world!"` . Since the `"` character
-is a special character, you need to escape it with a `\` character, like `"Is said \"Hello world!\""` .
-There are other escaping sequences, like `\n` for a new line, `\t` for a tab. Finally you'll need
-to escape the `\` character itself, like `\\` .
+They are text that is written between double quotes, like `"Hello world!"`.
 
 ### Symbols
 
