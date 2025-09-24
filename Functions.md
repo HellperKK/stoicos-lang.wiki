@@ -33,3 +33,6 @@ which takes a name as input and greetis it. Then you can call it like that `(gre
 ## Functions as data
 
 Functions can be passed as data to other functions, and can be returned from other functions.
+
+
+[Next section: Variables](https://github.com/HellperKK/stoicos-lang/wiki/Variables)

@@ -17,3 +17,5 @@ the variable.
 Is the Stoicos programming language there is no keywords, everything that looks like a variable is
 one. This makes the language consistent. For examples, the boolean values `true` and `false` are just
 variables.
+
+[Next section: Datas](https://github.com/HellperKK/stoicos-lang/wiki/Datas)
