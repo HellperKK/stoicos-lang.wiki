@@ -52,7 +52,7 @@ Returns the square root of num.
 
 ## (exp num)
 
-Returns e to the power of num;
+Returns e to the power of num; 
 
 ## (log num)
 
