@@ -1,6 +1,6 @@
 # Prelude
 
-## (import : Module)
+## (import :Module)
 
 Imports a module, like `(import :Math)` , and stores it in a variable of the same name.
 
