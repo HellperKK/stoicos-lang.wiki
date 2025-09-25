@@ -41,3 +41,7 @@ Sets the value to the key in map.
 ## (set_fun key f map)
 
 Sets to the key the result of (f value) where value if the current value bound to key.
+
+## (for_each f map)
+
+Applies (f key value) for each key-value pair in map.

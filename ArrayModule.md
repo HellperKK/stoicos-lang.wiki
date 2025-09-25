@@ -90,6 +90,14 @@ Tells if for all values in arr (f value) retruns true.
 
 Get the value in arr at position index.
 
+## (get_or index default arr)
+
+Get the value in arr at position index or default if the index is invalid.
+
+## (get_or_fun index f arr)
+
+Get the value in arr at position indexor (f) if the index is invalid.
+
 ## (slice min max arr)
 
 Get all the values in arr between position min (included) and max (excluded).
