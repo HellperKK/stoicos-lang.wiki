@@ -26,7 +26,7 @@ For example, you cound write a greeting function like this:
 })
 ```
 
-which takes a name as input and greetis it. Then you can call it like that `(greeting "world")` .
+which takes a name as input and greets it. Then you can call it like that `(greeting "world")` .
 
 ## Functions as data
 
