@@ -65,6 +65,6 @@ execution can be done multiple times, or event 0 times. A block can be writen li
 ```
 
 with an list of expressions separated by new lines and enclosed in curly brackets. When a block is
-evaluated, the value of the last expression is returned.
+evaluated, each expression isn evaluated in order and the value of the last expression is returned.
 
 [Next section: Prelude](https://github.com/HellperKK/stoicos-lang/wiki/Prelude)
