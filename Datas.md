@@ -38,7 +38,7 @@ Compound data are collections of data that holds multiple values.
 
 They are collections of simple data, and are usefull when you want to store a list of data. They are
 written like this `[1 2 3]` , with the elements separated by spaces ans enclosed in square brackets.
-The elemnts can be accessed using indexes, whici is the position of the element in the array, 
+The elements can be accessed using indexes, whici is the position of the element in the array, 
 starting by 0.
 
 ### Maps
