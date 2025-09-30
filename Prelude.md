@@ -31,16 +31,16 @@ Example
 ))
 ```
 
-## (cond [ [condition {block} ] [ condition2 {block2} ] ...])
+## (cond [ [{condition} {block} ] [ {condition2} {block2} ] ...])
 
-Iterates throught an array of pairs [condition {block}] utill the condition is true. Returns the value of the corresponding block after execution.
+Iterates throught an array of pairs [{condition} {block}] utill the condition is true. Returns the value of the corresponding block after execution.
 
 Example
 
 ```
 (cond [
-  [(== 1 2) {(println "Hello world!")}]
-  [(== 1 1) {(println "Goodbye world!")}] ;prints "Goodbye world!" and returns unit.
+  [{(== 1 2)} {(println "Hello world!")}]
+  [{(== 1 1)} {(println "Goodbye world!")}] ;prints "Goodbye world!" and returns unit.
   [true {(println "Not reached")}]
 ])
 ```
@@ -185,7 +185,7 @@ Checks if arg1 is greater than arg2.
 
 Checks if arg1 is greater than or equal to arg2.
 
-## (compare arg1 arg2)
+## (<=> arg1 arg2)
 
 Compares two values. Returns -1 if arg1 is less than arg2, 0 if they are equal and 1 if arg1 is greater than arg2.
 
