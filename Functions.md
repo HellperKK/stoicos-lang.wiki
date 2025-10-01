@@ -46,4 +46,20 @@ Let see with some examples:
 
 If you are familiar with functionnal programming, the idea is close to partial application.
 
+### Usage example
+
+One great example for the suspended application is the `|>` operator. It takes a value and an array of functions with only one parameter.
+With suspended application you can generate functions that take less arguments thant the function you input, like in the example above where `(#+ 14)`
+transofrms a two arguments functions into a single argument one.
+So, for instance, if I a a value (e.g 13) that I whan to add 1, then multiply by 5 and substracts 28. Instead of writing `(- (* (+ 13 1) 5 28)` 
+which is not that readable. i can write instead:
+```
+(|> 13 [
+  (#+ 1)
+  (#* 5)
+  (fun [:x] {(- x 28)})
+])
+```
+Which is more readable since the functions are writtent in the right order, as opposed as the first example.
+
 [Next section: Variables](https://github.com/HellperKK/stoicos-lang/wiki/Variables)
