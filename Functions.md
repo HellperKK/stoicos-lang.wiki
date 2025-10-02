@@ -7,7 +7,7 @@ getting a new data as output.
 ## Calling a function
 
 A function is call like this `(my_function arg1 arg2 ...)` . It is
-a list of elements enclosed in parenthesis and separated by spaces. The first element is the
+a list of elements enclosed in parenthesis and separated by spaces. Having one space between each element is **mandatory**. The first element is the
 function and the rest are the arguments. A function can take more arguments that needed and will ignore the surplus.
 
 ## Defining a function
