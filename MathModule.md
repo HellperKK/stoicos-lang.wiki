@@ -38,7 +38,7 @@ Returns the min value.
 
 Returns the max value.
 
-## (Math.floor num min max)
+## (Math.clamp num min max)
 
 Returns min if num < min or max if num > max else returns num.
 
