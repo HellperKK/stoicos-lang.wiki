@@ -61,3 +61,15 @@ Returns the natural log of num.
 ## (Math.log10 num)
 
 Returns the log base 10 of num.
+
+## (Math.cos num)
+
+Returns the cosinus of num.
+
+## (Math.sin num)
+
+Returns the sinus of num.
+
+## (Math.tan num)
+
+Returns the tangent of num.
