@@ -12,8 +12,9 @@ Here are the definitions of the standards modules:
 
 - [String module](https://github.com/HellperKK/stoicos-lang/wiki/StringModule)
 - [Array module](https://github.com/HellperKK/stoicos-lang/wiki/ArrayModule)
-- [Map module](https://github.com/HellperKK/stoicos-lang/wiki/MapModule)
 - [Struct module](https://github.com/HellperKK/stoicos-lang/wiki/StructModule)
 - [Loop module](https://github.com/HellperKK/stoicos-lang/wiki/LoopModule)
 - [Math module](https://github.com/HellperKK/stoicos-lang/wiki/MathModule)
-- [Canva module](https://github.com/HellperKK/stoicos-lang/wiki/CanvaModule)
+- [Random module](https://github.com/HellperKK/stoicos-lang/wiki/RandomModule)
+- [Server module](https://github.com/HellperKK/stoicos-lang/wiki/ServerModule)
+- [Game module](https://github.com/HellperKK/stoicos-lang/wiki/GameModule)

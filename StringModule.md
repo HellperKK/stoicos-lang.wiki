@@ -2,10 +2,6 @@
 
 Here are the definitions of the String module
 
-## String.type
-
-The string type representation.
-
 ## (String.uppercase str)
 
 Replaces all letter in str with uppercase ones.

@@ -6,14 +6,6 @@ Here are the definitions of the Array module:
 
 Same à the litteral [];
 
-## Array.type
-
-The type representation of an array of mixed values.
-
-## (Array.of t)
-
-Build an array type where all values are of type t.
-
 ## (Array.make x value)
 
 Creates an array of size x filled with value.

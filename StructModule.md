@@ -2,10 +2,6 @@
 
 Here are the definitions of the Struct module:
 
-## Struct.type
-
-Defines the type of a struct with no constraint.
-
 ## (Struct.make [[:key1 value1] [:key2 value2]...])
 
 Creates a map from an array of pairs of [key value] with the keys being symbolss.
