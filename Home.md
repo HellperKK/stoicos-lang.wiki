@@ -10,7 +10,7 @@ The Hello world program in the stoicos programming language is the following :
 (println "Hello world!")
 ```
 
-Save it in a file named `hello.txt` and run `Stoicos --run hello.txt` (or `Stoicos.exe --run hello.txt`).
+Save it in a file named `hello.txt` and run `Stoicos --run hello.txt` (or `Stoicos.exe --run hello.txt` on windows).
 
 You can see many [examples here](https://github.com/HellperKK/stoicos-lang/tree/main/examples).
 
