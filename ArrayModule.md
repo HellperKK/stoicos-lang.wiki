@@ -2,6 +2,10 @@
 
 Here are the definitions of the Array module:
 
+## Array.empty
+
+Same à the litteral [];
+
 ## Array.type
 
 The type representation of an array of mixed values.
