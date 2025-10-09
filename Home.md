@@ -10,7 +10,9 @@ The Hello world program in the stoicos programming language is the following :
 (println "Hello world!")
 ```
 
-Type it in the editor and then press the run button to see the result.
+Save it in a file named `hello.txt` and run `Stoicos --run hello.txt` (or `Stoicos.exe --run hello.txt`).
+
+You can see many [examples here](https://github.com/HellperKK/stoicos-lang/tree/main/examples).
 
 Feel free to change the text between the `"` pair to change the output. Try for example to print `Hello John` or `Goodbye world!` .
 
