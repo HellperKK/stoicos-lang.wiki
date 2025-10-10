@@ -19,7 +19,7 @@ Start a from a module that requires the following properties :
 
 ### More of the input object
 
-The input object has one property, `mouse`, which holds the `x` an `y` positions of the mouseand a function `get_input` which takes two symbols: the name on the input and the state to verify (that is to say `pressed` or `just_pressed`). THe function currently doesn't check if the input name to check is valid. for exemple `(inputs.get_input :a :pressed)` will tell if the button a is currently pressed.
+The input object has one property, `mouse`, which holds the `x` an `y` positions of the mouseand a function `pressed` and `just_pressed` which both take one symbols: the name on the input and retrun a boolean telling if the input is pressed of just_pressed. These functions currently don't check if the input name is valid. For example `(inputs.pressed :a)` will tell if the button a is currently pressed.
 
 ## (Server.sprite x y path)
 
