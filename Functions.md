@@ -9,6 +9,7 @@ getting a new data as output.
 A function is call like this `(my_function arg1 arg2 ...)` . It is
 a list of elements enclosed in parenthesis and separated by spaces. Having one space between each element is **mandatory**. The first element is the
 function and the rest are the arguments. A function can take more arguments that needed and will ignore the surplus.
+For example, when writing `(println "hello world!")` you called the function `println` with the string `"hello world"` as a parameter
 
 ## Defining a function
 
@@ -51,7 +52,7 @@ If you are familiar with functionnal programming, the idea is close to partial a
 One great example for the suspended application is the `|>` operator. It takes a value and an array of functions with only one parameter.
 With suspended application you can generate functions that take less arguments thant the function you input, like in the example above where `(#+ 14)`
 transofrms a two arguments functions into a single argument one.
-So, for instance, if I a a value (e.g 13) that I whan to add 1, then multiply by 5 and substracts 28. Instead of writing `(- (* (+ 13 1) 5 28)` 
+So, for instance, if I a a value (e.g 13) that I whan to add 1, then multiply by 5 and substracts 28. Instead of writing `(- (* (+ 13 1) 5) 28)` 
 which is not that readable. i can write instead:
 ```
 (|> 13 [
