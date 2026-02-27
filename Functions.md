@@ -27,7 +27,9 @@ For example, you cound write a greeting function like this:
 })
 ```
 
-which takes a name as input and greets it. Then you can call it like that `(greeting "world")` .
+which takes a name as input and greets it. Then you can call it like that `(greeting "world")`.
+
+You can also use the alis `fn` for the function `deffun`.
 
 ## Functions as data
 
