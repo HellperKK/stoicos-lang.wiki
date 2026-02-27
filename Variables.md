@@ -12,13 +12,13 @@ the variable.
 
 ## Variable grammar
 
-There are two types of name a variable can have: The first one is made by a letter of an underscore followed by 0 or more letters, underscores and digits.
+There are two types of name a variable can have: The first one is made by a letter or an underscore followed by 0 or more letters, underscores and digits.
 Like `a_number`, `a_number_42` or `A_SCREAMING_NAME`.
 The second one is made of one or more symbols from this list: `!`, `%`, `&`, `*`, `+`, `/`, `<`, `=`, `>`, `?`, `^`, `|`, `\`, `~`, `§`, `£`, `µ`, or `¤`
 
 ## No keywords
 
-Is the Stoicos programming language there is no keywords, everything that looks like a variable is
+Is the Stoicos programming language there are no keywords, everything that looks like a variable is
 one. This makes the language consistent. For examples, the boolean values `true` and `false` are just
 variables.
 
