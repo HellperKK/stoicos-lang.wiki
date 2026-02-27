@@ -201,11 +201,11 @@ Checks if either arg1 or arg2 is true. Returns true if either is true, false oth
 
 Reverse arg1. Returns true if arg1 is false, false otherwise.
 
-## (parseInt arg1)
+## (parse_int arg1)
 
 Converts a string to an integer.
 
-## (parseFloat arg1)
+## (parse_float arg1)
 
 Converts a string to a float.
 
