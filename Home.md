@@ -6,7 +6,7 @@ Here you will find documentation about the basic concepts behind the language.
 
 The Hello world program in the stoicos programming language is the following :
 
-```
+```lisp
 (println "Hello world!")
 ```
 

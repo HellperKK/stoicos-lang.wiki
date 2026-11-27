@@ -56,7 +56,7 @@ following syntax `my_struct.key`
 A block is a collection of statements whose execution is suspended. They are usefull for code whose
 execution can be done multiple times, or event 0 times. A block can be writen like this
 
-```
+```lisp
 {
   (println "Hello world!")
   (println 42)

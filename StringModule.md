@@ -24,7 +24,7 @@ Build a string of x times str.
 
 Example:
 
-```
+```lisp
 (String.make 2 "ha"); "haha"
 ```
 
@@ -34,7 +34,7 @@ Build a string of x times the result of `(f n)` where n is the nth time f has be
 
 Example:
 
-```
+```lisp
 (String.make_fun 3 (fun [:n] {(to_string (* n 14))})); "01428"
 ```
 
@@ -56,7 +56,7 @@ Cut str into an array of string whith sep as the separator.
 
 Example:
 
-```
+```lisp
 (String.split " and "  "good and bad and yellow"); ["good" "bad" "yellow"]
 ```
 
@@ -78,7 +78,7 @@ Formats a string replacing all occurencies of the pattern {n} with the nth value
 
 Example:
 
-```
+```lisp
 (String.format "My name is {0} and I'm {1} years old" ["Paul" 42]); "My name is Paul and I'm 42 years old"
 ```
 

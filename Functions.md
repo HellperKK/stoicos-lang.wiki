@@ -19,7 +19,7 @@ that is the function body.
 
 For example, you cound write a greeting function like this:
 
-```
+```lisp
 (deffun :greeting [:name] {
   (print "Hello ")
   (print name)
@@ -41,7 +41,7 @@ When prefixing a function name with a `#`, you generate a new function with susp
 
 Let see with some examples:
 
-```
+```lisp
 (def :sum (+ 14 28)); regular application.
 (def :plus14 (#+ 14)); generates a function that takes on argument and adds 14 to it.
 (def :gives42 (#+ 14 28)); generates a function that returns 42.
@@ -56,7 +56,7 @@ With suspended application you can generate functions that take less arguments t
 transofrms a two arguments functions into a single argument one.
 So, for instance, if I a a value (e.g 13) that I whan to add 1, then multiply by 5 and substracts 28. Instead of writing `(- (* (+ 13 1) 5) 28)` 
 which is not that readable. i can write instead:
-```
+```lisp
 (|> 13 [
   (#+ 1)
   (#* 5)

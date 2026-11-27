@@ -219,7 +219,7 @@ Pipes a value through a series of functions. Returns the value of the last funct
 
 Example
 
-```
+```lisp
 (|> "10"
   [
     parseInt; parse into 10
