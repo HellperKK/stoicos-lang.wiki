@@ -66,3 +66,5 @@ Then you can import that with the `require_module` function
 ```
 
 In addition of being lighter to write (since there is no need to put the code in a bloc), there is also an optimisation in the way of creating module by putting them into a cache. So importing it twice will not rerun the code.
+
+[Next section: Path resolution](https://github.com/HellperKK/stoicos-lang/wiki/PathResolution)
