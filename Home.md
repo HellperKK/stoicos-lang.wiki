@@ -23,3 +23,4 @@ Once you are done you can read the following sections :
 2. [Datas](https://github.com/HellperKK/stoicos-lang/wiki/Datas)
 3. [Prelude](https://github.com/HellperKK/stoicos-lang/wiki/Prelude)
 3. [Modules](https://github.com/HellperKK/stoicos-lang/wiki/Modules)
+3. [Path resolution](https://github.com/HellperKK/stoicos-lang/wiki/PathResolution)
