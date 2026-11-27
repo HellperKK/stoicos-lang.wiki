@@ -18,6 +18,9 @@ Here are the definitions of the standards modules:
 - [Random module](https://github.com/HellperKK/stoicos-lang/wiki/RandomModule)
 - [Server module](https://github.com/HellperKK/stoicos-lang/wiki/ServerModule)
 - [Game module](https://github.com/HellperKK/stoicos-lang/wiki/GameModule)
+- [Json module](https://github.com/HellperKK/stoicos-lang/wiki/JsonModule)
+- [DB module](https://github.com/HellperKK/stoicos-lang/wiki/DBModule)
+
 
 ## Creating your own modules
 
