@@ -18,3 +18,48 @@ Here are the definitions of the standards modules:
 - [Random module](https://github.com/HellperKK/stoicos-lang/wiki/RandomModule)
 - [Server module](https://github.com/HellperKK/stoicos-lang/wiki/ServerModule)
 - [Game module](https://github.com/HellperKK/stoicos-lang/wiki/GameModule)
+
+## Creating your own modules
+
+There are two ways of creating a module :
+
+### Struct.module
+
+The function `Struct.module` takes a bloc and evaluates it, taking all definition that are amde during evaluation to put them into a module and return it. For example :
+
+```lisp
+(import :Struct)
+
+(def :module (Struct.module {
+    (def :x 37)
+    (def :y 42)
+
+    (deffun :print [] {
+        (println x)
+        (println y)
+    })
+}))
+
+(println module.x) ; 37
+(println module.y) ; 42
+(module.print) ; print both values captured by the function
+```
+
+### Using a file as a module
+
+From a similar principle you can load a file as a module, it will run its code and put all definition inside a module and return it. For example :
+
+```lisp
+; deps.txt
+(def :x 42)
+```
+
+Then you can import that with the `require_module` function
+
+```lisp
+; main.txt in the same folder
+(def :module (require_module "./deps.txt"))
+(println module.x)
+```
+
+In addition of being lighter to write (since there is no need to put the code in a bloc), there is also an optimisation in the way of creating module by putting them into a cache. So importing it tiwce will not rerun the code.
